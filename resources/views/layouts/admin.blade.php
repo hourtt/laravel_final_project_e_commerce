@@ -212,7 +212,7 @@
 <body class="font-sans antialiased bg-slate-50 text-gray-900">
     <div class="flex min-h-screen">
 
-        <!-- ===================== SIDEBAR ===================== -->
+        <!--  SIDEBAR  -->
         <aside id="admin-sidebar"
             class="fixed inset-y-0 left-0 z-40 w-64 bg-slate-900 flex flex-col shadow-2xl overflow-hidden">
 
@@ -309,10 +309,10 @@
             <div class="px-3 py-4 border-t border-white/10 flex-shrink-0">
                 <a href="{{ route('profile.edit') }}"
                     class="profile-row flex items-center gap-3 px-3 py-2 rounded-xl w-full flexhover:bg-white/10 transition-colors mb-1">
-                    <div class="w-8 h-8 rounded-full overflow-hidden shadow-sm flex-shrink-0 bg-slate-800 border border-slate-700">
-                        <img src="{{ auth()->user()->profile_image_url }}" 
-                             alt="{{ auth()->user()->name }}" 
-                             class="w-full h-full object-cover">
+                    <div
+                        class="w-8 h-8 rounded-full overflow-hidden shadow-sm flex-shrink-0 bg-slate-800 border border-slate-700">
+                        <img src="{{ auth()->user()->profile_image_url }}" alt="{{ auth()->user()->name }}"
+                            class="w-full h-full object-cover">
                     </div>
                     <div class="user-info flex-1 min-w-0 nav-label">
                         <p class="text-white text-sm font-semibold truncate">{{ auth()->user()->name ?? 'Admin' }}</p>
@@ -336,7 +336,7 @@
             </div>
         </aside>
 
-        <!-- ===================== MAIN CONTENT ===================== -->
+        <!--  MAIN CONTENT  -->
         <div id="main-content" class="flex-1 ml-64 flex flex-col min-h-screen">
 
             <!-- Top Bar -->

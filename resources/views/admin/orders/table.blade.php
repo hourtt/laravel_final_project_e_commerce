@@ -84,23 +84,28 @@
                 <tr>
                     <td colspan="6" class="px-6 py-24 text-center bg-gray-50/30">
                         <div class="flex flex-col items-center justify-center max-w-[320px] mx-auto text-center">
-                            <div class="w-20 h-20 bg-white shadow-sm border border-gray-100 rounded-[24px] flex items-center justify-center mb-6">
-                                <svg class="w-10 h-10 text-gray-300 transition-transform group-hover:scale-110 duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                            <div
+                                class="w-20 h-20 bg-white shadow-sm border border-gray-100 rounded-[24px] flex items-center justify-center mb-6">
+                                <svg class="w-10 h-10 text-gray-300 transition-transform group-hover:scale-110 duration-500"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                                 </svg>
                             </div>
                             <h3 class="text-lg font-bold text-gray-900 mb-2">
-                                @if(request('date'))
+                                @if (request('date'))
                                     There is no order on {{ \Carbon\Carbon::parse(request('date'))->format('d/M/y') }}
                                 @else
                                     No Orders Found
                                 @endif
                             </h3>
                             <p class="text-gray-500 text-sm leading-relaxed">
-                                @if(request('date'))
-                                    We couldn't find any transactions for the selected date. Try choosing another period or clear the filter.
+                                @if (request('date'))
+                                    We couldn't find any transactions for the selected date. Try choosing another period
+                                    or clear the filter.
                                 @else
-                                    Your order list is currently empty. Once transactions start coming in, they will appear right here.
+                                    Your order list is currently empty. Once transactions start coming in, they will
+                                    appear right here.
                                 @endif
                             </p>
                         </div>
